@@ -1,0 +1,148 @@
+/* ======== Estilos Generales ======== */
+body {
+  font-family: 'Trebuchet MS', sans-serif;
+  background: linear-gradient(to bottom, #87ceeb, #fff);
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.hidden {
+  display: none;
+}
+
+button {
+  background: #4caf50;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: transform 0.2s;
+  margin: 5px;
+}
+
+button:hover {
+  background: #388e3c;
+  transform: scale(1.05);
+}
+
+/* ======== Pantallas ======== */
+#start-screen, 
+#lesson-screen, 
+#play-screen, 
+#medals-screen {
+  text-align: center;
+  width: 900px;
+  height: 500px;
+  background: #f0fff4;
+  border: 3px solid #333;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  padding: 20px;
+}
+
+/* ======== HUD ======== */
+.hud {
+  display: flex;
+  justify-content: space-around;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 10px;
+  border-radius: 10px;
+  border: 2px solid #333;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+/* ======== Barra de Progreso ======== */
+#progress-bar {
+  width: 100%;
+  height: 20px;
+  background: #ddd;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  overflow: hidden;
+  border: 2px solid #333;
+}
+
+#progress-fill {
+  width: 0%;
+  height: 100%;
+  background: linear-gradient(to right, #4caf50, #8bc34a);
+  transition: width 0.5s ease;
+}
+
+/* ======== Área del Juego ======== */
+#game-area {
+  position: relative;
+  width: 100%;
+  height: 250px;
+  border: 2px dashed #444;
+  margin-bottom: 15px;
+  background: #e0f7fa;
+  border-radius: 10px;
+}
+
+#character {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  font-size: 2.5rem;
+  transition: left 0.5s ease;
+}
+
+#door {
+  position: absolute;
+  bottom: 20px;
+  left: 700px;
+  font-size: 3rem;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+#door:hover {
+  transform: scale(1.2);
+}
+
+/* ======== Caja de Preguntas ======== */
+#question-box {
+  background: white;
+  border: 2px solid #333;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  width: 350px;
+  margin: 0 auto;
+}
+
+#feedback {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+/* ======== Medallas ======== */
+#achievements {
+  margin-top: 10px;
+}
+
+.medal {
+  background: gold;
+  padding: 15px;
+  margin: 10px;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  display: inline-block;
+  border: 2px solid #444;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+#medals-list {
+  margin: 20px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}

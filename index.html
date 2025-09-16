@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Juego de Geometría</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+  <!-- Pantalla de Inicio -->
+  <div id="start-screen">
+    <h1>🏫 Juego de Geometría</h1>
+    <p>Aprende figuras y fórmulas jugando</p>
+    <button id="play-btn">▶ Jugar</button>
+    <button id="medals-btn">🏅 Ver Medallas</button>
+    <button id="exit-btn">❌ Salir</button>
+  </div>
+
+  <!-- Pantalla de Lección -->
+  <div id="lesson-screen" class="hidden">
+    <h1 id="lesson-title">Nivel 1: Triángulos</h1>
+    <p id="lesson-text">Fórmula: A = (base × altura) / 2</p>
+    <button id="start-game">Comenzar</button>
+  </div>
+
+  <!-- Pantalla de Juego -->
+  <div id="play-screen" class="hidden">
+    <div class="hud">
+      <span>Puntaje: <span id="score">0</span></span>
+      <span>Vidas: <span id="lives">3</span></span>
+      <span>Nivel: <span id="level">1</span></span>
+      <span>Mejor puntaje: <span id="highscore">0</span></span>
+    </div>
+
+    <div id="progress-bar"><div id="progress-fill"></div></div>
+
+    <div id="game-area">
+      <div id="character">😀</div>
+      <div id="door">🚪</div>
+    </div>
+
+    <div id="question-box" class="hidden">
+      <p id="question"></p>
+      <input type="number" id="answer" placeholder="Tu respuesta">
+      <button id="submit">Responder</button>
+      <p id="feedback"></p>
+    </div>
+
+    <div id="achievements"></div>
+  </div>
+
+  <!-- Pantalla de Medallas -->
+  <div id="medals-screen" class="hidden">
+    <h1>🏅 Tus Medallas</h1>
+    <div id="medals-list"></div>
+    <button id="back-btn">⬅ Volver</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
